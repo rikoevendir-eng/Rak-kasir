@@ -16,6 +16,8 @@ jobs:
         run: npm install && npx playwright install --with-deps chromium
       - name: Render
         run: node render.js
+        env:
+          WORKERS: '2'
       - uses: actions/upload-artifact@v4
         with:
           name: video-rahasia-rak-kasir
