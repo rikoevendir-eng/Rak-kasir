@@ -1,0 +1,7 @@
+1) Di Codespaces/terminal repo Rak-kasir, unggah file ZIP ini (drag ke panel Explorer).
+2) Jalankan satu perintah ini di terminal:
+
+unzip -o Rak-kasir-render.zip && git add -A && git commit -m "animasi + render" && git push
+
+3) Buka GitHub repo -> tab Actions -> "Render video" -> Run workflow (tombol hijau).
+4) Tunggu selesai (sekitar 15-40 menit), klik run-nya, di bagian Artifacts unduh "video-rahasia-rak-kasir" (isinya MP4).
